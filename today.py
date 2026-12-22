@@ -149,6 +149,7 @@ def card(stats, today):
         row("Email", "work.princemachal171@gmail.com"),
         row("LinkedIn", "princemachal171"),
         row("X", "princemachal171"),
+        row("GitHub.Second", "prince-machal"),
         "",
         "GitHub Stats",
         row("Repos", n["repos"]),
