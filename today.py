@@ -134,6 +134,7 @@ def card(stats, today):
         row("Uptime", uptime(START, today)),
         row("Host", "Idea Clan (FabFunnel)"),
         row("Kernel", "Software Development Engineer (Gen AI backends)"),
+        row("Focus", "LLM agents, RAG, LLM cost reduction"),
         row("IDE", "VS Code, Claude Code"),
         "",
         row("Languages.Programming", "Python, JavaScript, C++"),
